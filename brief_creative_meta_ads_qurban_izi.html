@@ -1,0 +1,348 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font-sans); }
+  .brief-wrap { padding: 1rem 0; }
+  .section-title { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; color: var(--color-text-secondary); text-transform: uppercase; margin-bottom: 12px; }
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: 12px; }
+  .card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .badge { font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: var(--border-radius-md); }
+  .badge-teal { background: #E1F5EE; color: #0F6E56; }
+  .badge-amber { background: #FAEEDA; color: #854F0B; }
+  .badge-purple { background: #EEEDFE; color: #3C3489; }
+  .badge-coral { background: #FAECE7; color: #993C1D; }
+  .badge-blue { background: #E6F1FB; color: #185FA5; }
+  .badge-pink { background: #FBEAF0; color: #72243E; }
+  .card-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+  .card-sub { font-size: 12px; color: var(--color-text-secondary); margin-top: 2px; }
+  .row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; margin-bottom: 12px; }
+  .row3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-bottom: 12px; }
+  .info-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px; }
+  .info-label { font-size: 11px; color: var(--color-text-secondary); margin-bottom: 4px; }
+  .info-value { font-size: 13px; font-weight: 500; color: var(--color-text-primary); line-height: 1.5; }
+  .hook-item { border-left: 2px solid #9FE1CB; padding: 8px 12px; margin-bottom: 8px; border-radius: 0; background: var(--color-background-secondary); }
+  .hook-tag { font-size: 10px; font-weight: 500; color: #0F6E56; margin-bottom: 3px; }
+  .hook-text { font-size: 13px; color: var(--color-text-primary); line-height: 1.5; font-style: italic; }
+  .spec-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .spec-row:last-child { border-bottom: none; }
+  .spec-key { font-size: 12px; color: var(--color-text-secondary); }
+  .spec-val { font-size: 12px; font-weight: 500; color: var(--color-text-primary); text-align: right; }
+  .divider { height: 0.5px; background: var(--color-border-tertiary); margin: 16px 0; }
+  .format-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; margin-bottom: 12px; }
+  .format-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px; }
+  .format-icon { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; margin-bottom: 8px; }
+  .format-name { font-size: 12px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 3px; }
+  .format-desc { font-size: 11px; color: var(--color-text-secondary); line-height: 1.5; }
+  .timeline { display: flex; flex-direction: column; gap: 8px; }
+  .tl-row { display: flex; gap: 10px; align-items: flex-start; }
+  .tl-dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+  .tl-content { font-size: 12px; color: var(--color-text-primary); line-height: 1.5; }
+  .tl-phase { font-weight: 500; }
+  h2 { font-size: 16px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 4px; }
+  .meta-header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .meta-icon { width: 40px; height: 40px; border-radius: var(--border-radius-md); background: #EEEDFE; display: flex; align-items: center; justify-content: center; }
+  .meta-title { font-size: 18px; font-weight: 500; color: var(--color-text-primary); }
+  .meta-sub { font-size: 13px; color: var(--color-text-secondary); }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .pill { font-size: 11px; padding: 3px 8px; border-radius: 99px; border: 0.5px solid var(--color-border-tertiary); color: var(--color-text-secondary); background: var(--color-background-secondary); }
+</style>
+
+<div class="brief-wrap">
+  <h2 style="sr-only">Brief Creative Meta Ads – Qurban Olahan IZI</h2>
+
+  <div class="meta-header">
+    <div class="meta-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="9" height="9" rx="2" fill="#7F77DD"/><rect x="13" y="2" width="9" height="9" rx="2" fill="#AFA9EC"/><rect x="2" y="13" width="9" height="9" rx="2" fill="#AFA9EC"/><rect x="13" y="13" width="9" height="9" rx="2" fill="#7F77DD"/></svg>
+    </div>
+    <div>
+      <div class="meta-title">Brief Creative – Meta Ads</div>
+      <div class="meta-sub">Qurban Olahan IZI · Idul Adha 2026</div>
+    </div>
+  </div>
+
+  <!-- SECTION 1: CAMPAIGN OVERVIEW -->
+  <div class="section-title">1 · Campaign overview</div>
+  <div class="row">
+    <div class="info-card">
+      <div class="info-label">Produk</div>
+      <div class="info-value">Qurban Olahan IZI – Citarasa Nusantara</div>
+    </div>
+    <div class="info-card">
+      <div class="info-label">Platform</div>
+      <div class="info-value">Meta Ads (Facebook, Instagram, Stories, Reels)</div>
+    </div>
+    <div class="info-card" style="margin-top:10px">
+      <div class="info-label">Tujuan campaign</div>
+      <div class="info-value">Konversi – mendorong transaksi langsung di landing page</div>
+    </div>
+    <div class="info-card" style="margin-top:10px">
+      <div class="info-label">Periode iklan</div>
+      <div class="info-value">April – Juni 2026 (peak: H-14 s/d H-3 Idul Adha)</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 2: PESAN UTAMA -->
+  <div class="section-title">2 · Pesan utama & USP</div>
+  <div class="row3">
+    <div class="card" style="text-align:center;">
+      <div class="info-label" style="text-align:center">Syariah</div>
+      <div style="font-size:22px; margin: 6px 0;">&#x2713;</div>
+      <div class="info-value" style="font-size:12px; text-align:center">Pemotongan sesuai syariah, halal certified</div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <div class="info-label" style="text-align:center">Higienis</div>
+      <div style="font-size:22px; margin: 6px 0; color:#1D9E75">&#x2739;</div>
+      <div class="info-value" style="font-size:12px; text-align:center">Diproses oleh UMKM lokal, siap saji</div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <div class="info-label" style="text-align:center">Berdampak</div>
+      <div style="font-size:22px; margin: 6px 0; color:#3C3489">&#9679;</div>
+      <div class="info-value" style="font-size:12px; text-align:center">Sampai ke pelosok negeri & Gaza Palestina</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 3: TARGET AUDIENCE -->
+  <div class="section-title">3 · Target audience</div>
+  <div class="row">
+    <div class="card">
+      <div class="card-header">
+        <span class="badge badge-teal">Segmen A</span>
+      </div>
+      <div class="card-title">Muslim Urban Kelas Menengah</div>
+      <div class="card-sub">Usia 25–45 thn · Kota besar · Bekerja / profesional</div>
+      <div class="pill-row">
+        <span class="pill">Donatur online</span>
+        <span class="pill">Pengguna e-wallet</span>
+        <span class="pill">Interest: Islam, sedekah</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="badge badge-purple">Segmen B</span>
+      </div>
+      <div class="card-title">Simpatisan Palestina</div>
+      <div class="card-sub">Usia 20–50 thn · Aktif di medsos · Empati tinggi</div>
+      <div class="pill-row">
+        <span class="pill">Follow akun berita Palestina</span>
+        <span class="pill">Pernah donasi kemanusiaan</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="badge badge-amber">Segmen C</span>
+      </div>
+      <div class="card-title">Komunitas & Korporat</div>
+      <div class="card-sub">Grup pengajian, kantor, arisan · Qurban sapi 1 ekor</div>
+      <div class="pill-row">
+        <span class="pill">Interest: bisnis halal</span>
+        <span class="pill">Admin grup WA/IG</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="badge badge-coral">Segmen D</span>
+      </div>
+      <div class="card-title">Retargeting</div>
+      <div class="card-sub">Pengunjung landing page · Interaksi konten IZI sebelumnya</div>
+      <div class="pill-row">
+        <span class="pill">Custom audience pixel</span>
+        <span class="pill">Lookalike 1–3%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 4: HOOK & COPY -->
+  <div class="section-title">4 · Hook & copy per segmen</div>
+
+  <div class="card">
+    <div class="card-header"><span class="badge badge-teal">Segmen A · Praktis & terpercaya</span></div>
+    <div class="hook-item">
+      <div class="hook-tag">Hook – video/reels</div>
+      <div class="hook-text">"Qurban tahun ini, nggak perlu repot. Semua diurus IZI – dari sembelih, olah, sampai distribusi ke yang benar-benar butuh."</div>
+    </div>
+    <div class="hook-item">
+      <div class="hook-tag">Hook – carousel/feed</div>
+      <div class="hook-text">"Mulai Rp 2.950.000 · Proses higienis · Lacak status real-time · E-sertifikat dikirim ke kamu"</div>
+    </div>
+    <div class="hook-item">
+      <div class="hook-tag">Body copy</div>
+      <div class="hook-text">"Qurban Olahan IZI hadir buat kamu yang ingin berqurban dengan mudah, nyaman, dan tepat sasaran. Dagingnya diolah UMKM lokal, jadi siap saji dan langsung bisa disantap oleh penerima manfaat. Tersertifikasi halal, didistribusikan ke pelosok negeri."</div>
+    </div>
+    <div class="hook-item">
+      <div class="hook-tag">CTA</div>
+      <div class="hook-text">"Qurban Sekarang →"</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="badge badge-purple">Segmen B · Empati Palestina</span></div>
+    <div class="hook-item">
+      <div class="hook-tag">Hook – video/reels</div>
+      <div class="hook-text">"Tahun ini, qurbanmu bisa sampai ke Gaza, Palestina. Bersama IZI, setiap ibadah qurbanmu punya dampak nyata bagi saudara kita di sana."</div>
+    </div>
+    <div class="hook-item">
+      <div class="hook-tag">Hook – stories</div>
+      <div class="hook-text">"Qurban untuk Gaza · Mulai Rp 3.500.000 · 1/7 Sapi / Kerbau · Sesuai syariah"</div>
+    </div>
+    <div class="hook-item">
+      <div class="hook-tag">CTA</div>
+      <div class="hook-text">"Titip Qurban ke Gaza →"</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="badge badge-amber">Segmen C · Komunitas & Korporat</span></div>
+    <div class="hook-item">
+      <div class="hook-tag">Hook – feed/carousel</div>
+      <div class="hook-text">"Mau qurban bareng kantor atau komunitas? 1 ekor sapi IZI – diurus lengkap, sertifikat per orang, laporan & video dikirim ke semua peserta."</div>
+    </div>
+    <div class="hook-item">
+      <div class="hook-tag">CTA</div>
+      <div class="hook-text">"Hubungi Qurban Center IZI →"</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 5: FORMAT KREATIF -->
+  <div class="section-title">5 · Format & spesifikasi kreatif</div>
+  <div class="format-grid">
+    <div class="format-card">
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+        <div style="width:24px; height:24px; border-radius:4px; background:#E1F5EE; display:flex; align-items:center; justify-content:center;">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#0F6E56" stroke-width="1.5"/><polygon points="6,5 12,8 6,11" fill="#0F6E56"/></svg>
+        </div>
+        <div class="format-name">Video Reels (9:16)</div>
+      </div>
+      <div class="format-desc">Durasi 15–30 detik · Hook 3 detik pertama · Sound on + caption · Tujuan: awareness & consideration</div>
+      <div style="margin-top:8px;">
+        <span class="pill">Proses olahan</span>
+        <span class="pill">Distribusi Gaza</span>
+        <span class="pill">Testimoni</span>
+      </div>
+    </div>
+    <div class="format-card">
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+        <div style="width:24px; height:24px; border-radius:4px; background:#FAEEDA; display:flex; align-items:center; justify-content:center;">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="5" height="10" rx="1" fill="#BA7517"/><rect x="7" y="3" width="5" height="10" rx="1" fill="#BA7517" opacity="0.5"/><rect x="12" y="5" width="3" height="6" rx="1" fill="#BA7517" opacity="0.3"/></svg>
+        </div>
+        <div class="format-name">Carousel (1:1)</div>
+      </div>
+      <div class="format-desc">3–5 slide · Slide 1 = hook kuat · Slide terakhir = CTA · Tujuan: edukasi & konversi</div>
+      <div style="margin-top:8px;">
+        <span class="pill">5 manfaat</span>
+        <span class="pill">Produk + harga</span>
+        <span class="pill">Cara order</span>
+      </div>
+    </div>
+    <div class="format-card">
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+        <div style="width:24px; height:24px; border-radius:4px; background:#EEEDFE; display:flex; align-items:center; justify-content:center;">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="1" fill="#7F77DD"/></svg>
+        </div>
+        <div class="format-name">Static Image (1:1 / 4:5)</div>
+      </div>
+      <div class="format-desc">Headline besar · Harga & produk jelas · CTA menonjol · Tujuan: retargeting & konversi</div>
+      <div style="margin-top:8px;">
+        <span class="pill">Countdown Idul Adha</span>
+        <span class="pill">Harga promo</span>
+      </div>
+    </div>
+    <div class="format-card">
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+        <div style="width:24px; height:24px; border-radius:4px; background:#FBEAF0; display:flex; align-items:center; justify-content:center;">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><rect x="2" y="1" width="12" height="14" rx="2" stroke="#99355A" stroke-width="1.5"/><line x1="5" y1="5" x2="11" y2="5" stroke="#99355A" stroke-width="1.2"/><line x1="5" y1="8" x2="11" y2="8" stroke="#99355A" stroke-width="1.2" opacity="0.5"/></svg>
+        </div>
+        <div class="format-name">Stories (9:16)</div>
+      </div>
+      <div class="format-desc">Durasi ≤15 detik · Swipe up ke landing page · Teks besar · Tujuan: traffic & konversi cepat</div>
+      <div style="margin-top:8px;">
+        <span class="pill">Last chance</span>
+        <span class="pill">Retargeting</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 6: TONE & VISUAL -->
+  <div class="section-title">6 · Tone of voice & visual direction</div>
+  <div class="row">
+    <div class="info-card">
+      <div class="info-label">Tone</div>
+      <div class="info-value">Hangat · Emosional · Informatif · Inspiratif · Tidak menggurui</div>
+    </div>
+    <div class="info-card">
+      <div class="info-label">Visual style</div>
+      <div class="info-value">Foto/video real (bukan ilustrasi) · Warna hijau & emas dominan · Bersih & tidak terlalu banyak teks</div>
+    </div>
+    <div class="info-card" style="margin-top:10px">
+      <div class="info-label">Yang harus ada</div>
+      <div class="info-value">Logo IZI · Harga produk · CTA jelas · Sertifikasi halal</div>
+    </div>
+    <div class="info-card" style="margin-top:10px">
+      <div class="info-label">Yang harus dihindari</div>
+      <div class="info-value">Gambar sensitif hewan sembelih · Klaim berlebihan · Terlalu banyak teks di visual</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 7: TIMELINE -->
+  <div class="section-title">7 · Fase campaign & do's per fase</div>
+  <div class="card">
+    <div class="timeline">
+      <div class="tl-row">
+        <div class="tl-dot" style="background:#9FE1CB"></div>
+        <div class="tl-content"><span class="tl-phase">Fase 1 – Awareness (April)</span> · Video distribusi qurban tahun lalu · Konten edukatif "kenapa qurban olahan?" · Budget rendah, jangkauan luas</div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-dot" style="background:#7F77DD"></div>
+        <div class="tl-content"><span class="tl-phase">Fase 2 – Consideration (Mei)</span> · Carousel penjelasan produk & harga · Testimoni pequrban · Retargeting pengunjung landing page</div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-dot" style="background:#EF9F27"></div>
+        <div class="tl-content"><span class="tl-phase">Fase 3 – Conversion (Juni, H-30 s/d H-14)</span> · Static ads harga + CTA · Stories countdown · Budget 2x lipat · Lookalike audience aktif</div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-dot" style="background:#E24B4A"></div>
+        <div class="tl-content"><span class="tl-phase">Fase 4 – Last Chance (H-14 s/d H-3)</span> · "Hari terakhir qurban!" · Budget 3x · Retargeting super ketat · Fokus konversi langsung</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 8: KPI -->
+  <div class="section-title" style="margin-top:16px">8 · KPI sukses</div>
+  <div class="row3">
+    <div class="info-card" style="text-align:center">
+      <div class="info-label" style="text-align:center">CTR</div>
+      <div style="font-size:20px; font-weight:500; color: var(--color-text-primary); margin-top:4px;">> 1,5%</div>
+    </div>
+    <div class="info-card" style="text-align:center">
+      <div class="info-label" style="text-align:center">CPM target</div>
+      <div style="font-size:20px; font-weight:500; color: var(--color-text-primary); margin-top:4px;">< Rp 25rb</div>
+    </div>
+    <div class="info-card" style="text-align:center">
+      <div class="info-label" style="text-align:center">CPC target</div>
+      <div style="font-size:20px; font-weight:500; color: var(--color-text-primary); margin-top:4px;">< Rp 2.000</div>
+    </div>
+    <div class="info-card" style="text-align:center; margin-top:10px">
+      <div class="info-label" style="text-align:center">Conv. Rate</div>
+      <div style="font-size:20px; font-weight:500; color: var(--color-text-primary); margin-top:4px;">> 2%</div>
+    </div>
+    <div class="info-card" style="text-align:center; margin-top:10px">
+      <div class="info-label" style="text-align:center">Cost/Transaksi</div>
+      <div style="font-size:20px; font-weight:500; color: var(--color-text-primary); margin-top:4px;">< Rp 200rb</div>
+    </div>
+    <div class="info-card" style="text-align:center; margin-top:10px">
+      <div class="info-label" style="text-align:center">ROAS</div>
+      <div style="font-size:20px; font-weight:500; color: var(--color-text-primary); margin-top:4px;">> 15x</div>
+    </div>
+  </div>
+</div>
